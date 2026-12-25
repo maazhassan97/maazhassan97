@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Muhammad Maaz Hassan, IT Support Specialist in Italy">
+  <rect width="1200" height="260" rx="16" fill="#12303f"/>
+  <g stroke="#3f7f8f" stroke-width="3" fill="none">
+    <path d="M1000 130 L900 65 M1000 130 L1110 60 M1000 130 L895 195 M1000 130 L1115 190 M1000 130 L1000 38"/>
+  </g>
+  <g fill="#12303f" stroke="#7cc4c4" stroke-width="4">
+    <circle cx="900" cy="65" r="14"/>
+    <circle cx="1110" cy="60" r="14"/>
+    <circle cx="895" cy="195" r="14"/>
+    <circle cx="1115" cy="190" r="14"/>
+    <circle cx="1000" cy="38" r="14"/>
+  </g>
+  <circle cx="1000" cy="130" r="26" fill="#f2b45a"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="64" y="116" font-size="56" font-weight="700" fill="#ffffff">Muhammad Maaz Hassan</text>
+    <text x="64" y="168" font-size="30" fill="#f2b45a">IT Support Specialist in Italy</text>
+    <text x="64" y="210" font-size="24" fill="#c5dadd">Desktop support, networking and user support</text>
+  </g>
+</svg>

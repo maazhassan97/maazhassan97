@@ -1,16 +1,33 @@
-## Hi there 👋
+![Muhammad Maaz Hassan, IT Support Specialist in Italy](assets/header.svg)
 
-<!--
-**maazhassan97/maazhassan97** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Maaz
 
-Here are some ideas to get you started:
+I work in IT support in Italy. I look after networks, systems and PCs across five locations in Venice, Milan, Como and Florence, and I help the people who use them every day.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+When something stops working, I find the cause, fix it and explain it in simple words. If a vendor or supplier needs to be involved, I deal with them too.
+
+## What I work with
+
+* **Desktop support:** helping staff with their PCs and the systems they use
+* **Networking:** looking after networks and fixing connection problems
+* **User support:** helping people who are not technical get back to work
+* **Vendor support:** working with suppliers on IT problems
+
+## Experience
+
+| Role | Where |
+| :--- | :--- |
+| IT support, current role | Venice, Milan, Como and Florence |
+| IT Support Engineer | Venice |
+| IT Intern | Dalda Foods, Pakistan |
+
+## Studies
+
+I am finishing my master's in Data Analytics for Business and Society at Ca' Foscari University of Venice. My exams and internship are done and only the thesis is left.
+
+Some of what I studied:
+
+* Computer Programming and Data Management
+* Data Analytics and Artificial Intelligence
+* Statistical Learning for Data Science
+* Data Protection Regulation
