@@ -1,33 +1,86 @@
-![Muhammad Maaz Hassan, IT Support Specialist in Italy](assets/header.svg)
+<img src="assets/header.svg" width="100%" alt="Muhammad Maaz Hassan, IT Support Specialist in Italy. Desktop support, networking and user support.">
 
-# Hi, I'm Maaz
+## Hi, I'm Maaz
 
-I work in IT support in Italy. I look after networks, systems and PCs across five locations in Venice, Milan, Como and Florence, and I help the people who use them every day.
+I work in IT support and I'm based in Milan. I look after networks, systems and PCs across five locations in Venice, Milan, Como and Florence, and I help the people who use them every day.
 
-When something stops working, I find the cause, fix it and explain it in simple words. If a vendor or supplier needs to be involved, I deal with them too.
+When a PC, a system or a connection stops working, I find the cause, fix it and explain it in simple words. I'm also finishing a master's in data analytics.
 
-## What I work with
+**I'm open to IT Support, Desktop Support, Help Desk and Network Support roles in Italy, on site or hybrid.**
 
-* **Desktop support:** helping staff with their PCs and the systems they use
-* **Networking:** looking after networks and fixing connection problems
-* **User support:** helping people who are not technical get back to work
-* **Vendor support:** working with suppliers on IT problems
+<a href="https://www.linkedin.com/in/iammaazhassan"><img src="assets/linkedin.svg" height="44" alt="Connect with me on LinkedIn"></a>
+
+## What I can help with
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/desktop.svg" width="36" height="36" alt=""><br>
+      <b>Desktop support</b><br>
+      PCs, laptops and printers, setup and repairs
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/users.svg" width="36" height="36" alt=""><br>
+      <b>End user support</b><br>
+      Help on site and remotely, explained in simple words
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/network.svg" width="36" height="36" alt=""><br>
+      <b>Networking</b><br>
+      LAN and wireless support and troubleshooting
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/hardware.svg" width="36" height="36" alt=""><br>
+      <b>Hardware and software</b><br>
+      Windows, Microsoft Office and user accounts
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/ticket.svg" width="36" height="36" alt=""><br>
+      <b>IT ticketing and help desk</b><br>
+      Requests logged and followed up until they are fixed
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/vendor.svg" width="36" height="36" alt=""><br>
+      <b>Vendors and suppliers</b><br>
+      Repairs, equipment orders and price comparison
+    </td>
+  </tr>
+</table>
 
 ## Experience
 
-| Role | Where |
-| :--- | :--- |
-| IT support, current role | Venice, Milan, Como and Florence |
-| IT Support Engineer | Venice |
-| IT Intern | Dalda Foods, Pakistan |
+### Information Technology Manager
+**New Generation Hostel, Milan** · November 2024 to now
 
-## Studies
+* Manage the networks and IT systems at all five locations
+* Give desktop support to reception staff and set up their PCs, printers and accounts
+* Look after the booking systems and train staff to use them
+* Work with vendors on support, repairs and equipment
 
-I am finishing my master's in Data Analytics for Business and Society at Ca' Foscari University of Venice. My exams and internship are done and only the thesis is left.
+### Information Technology Support Specialist
+**Hotel Ariston, Venice** · November 2022 to September 2024
 
-Some of what I studied:
+* Looked after the network and fixed connection and wireless problems
+* Supported staff PCs, printers, card machines and the booking system
+* Gave remote support to the other locations and visited when needed
 
-* Computer Programming and Data Management
-* Data Analytics and Artificial Intelligence
-* Statistical Learning for Data Science
-* Data Protection Regulation
+### Information Technology Trainee
+**Dalda Foods, Islamabad** · September 2019 to December 2019
+
+* Helped staff with computer, software and login problems, at their desks and over the phone
+* Set up desktops, laptops and printers, and installed Windows and Microsoft Office
+* Logged support requests and followed up until they were fixed
+
+## Education
+
+**Master's degree in Data Analytics for Business and Society**<br>
+Ca' Foscari University of Venice · thesis in progress, finishing March 2027
+
+**Bachelor of Science in Computer Technology**<br>
+International Islamic University, Islamabad · 2017 to 2021
+
+**Data skills:** artificial intelligence, data engineering and natural language processing
